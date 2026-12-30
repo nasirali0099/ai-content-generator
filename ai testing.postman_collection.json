@@ -1,0 +1,529 @@
+{
+  "info": {
+    "_postman_id": "3d63f9c0-5cd3-4342-b304-065b00acd8d4",
+    "name": "ai testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "15358225"
+  },
+  "item": [
+    {
+      "name": "generate-content",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product\": \"Laravel development\",\n  \"description\": \"Technical\",\n  \"audience\": \"Software development service promotion\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ai/generate-content",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ai",
+            "generate-content"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "webhook/ai-marketing",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product\": \"Payment Gateway Integration Services\",\n  \"description\": \"Secure payment gateway integrations using Stripe, Checkout.com, Worldpay, Apple Pay, Google Pay, Laravel APIs, automated refunds and transaction monitoring.\",\n  \"audience\": \"International fintech companies, e-commerce businesses and SaaS startups\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-marketing",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-marketing"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://127.0.0.1:8000/api/ai/generate-content",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product\": \"Laravel development\",\n  \"description\": \"Technical\",\n  \"audience\": \"Software development service promotion\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ai/generate-content",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ai",
+            "generate-content"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "business/services",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/business/services",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "business",
+            "services"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ai-business-assistant",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"message\": \"What services does AgentCognivo Technologies provide?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-business-assistant",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-business-assistant"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ai-business-assistant Copy",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "// {\n//     \"message\": \"Can your company integrate Stripe and other payment gateways?\"\n// }\n// {\n//     \"message\": \"How can I book a free consultation?\"\n// }\n// {\n//     \"message\": \"How can AgentCognivo Technologies automate my business processes using AI?\"\n// }\n// {\n//     \"message\": \"What is the exact price of developing a custom SaaS application?\"\n// }\n// {\n//     \"message\": \"What services does AgentCognivo Technologies provide?\"\n// }\n// {\n//     \"message\": \"Which payment gateways does your company support?\"\n// }\n{\n    \"message\": \"How can I book a free consultation?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-business-assistant",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-business-assistant"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "api/knowledge",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/knowledge",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "knowledge"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "webhook/ai-document-upload",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": [
+                "/Users/raonasir/Downloads/agentcognivo-knowledge-base.pdf"
+              ]
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-document-upload",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-document-upload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "webhook/ai-document-assistant",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "// {\n//     \"message\": \"What services does AgentCognivo Technologies provide?\"\n// }\n// {\n//     \"message\": \"What AI automation services do you provide?\"\n// }\n// {\n//     \"message\": \"What is your pricing policy for custom software development?\"\n// }\n// {\n//     \"message\": \"What is the exact annual revenue of AgentCognivo Technologies?\"\n// }\n{\n    \"message\": \"What is your pricing policy? Include the document source.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-document-assistant",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-document-assistant"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ai/analyze-lead",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"John Smith\",\n    \"email\": \"john@example.com\",\n    \"company\": \"TechNova Solutions\",\n    \"service\": \"AI Workflow Automation\",\n    \"budget\": \"5000 USD\",\n    \"timeline\": \"30 days\",\n    \"requirements\": \"We need an AI customer support agent integrated with our CRM, website and internal APIs.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ai/analyze-lead",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ai",
+            "analyze-lead"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "webhook/ai-lead",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"David Brown\",\n    \"email\": \"david@example.com\",\n    \"company\": \"Startup\",\n    \"service\": \"Software Development\",\n    \"budget\": \"Unknown\",\n    \"timeline\": \"Unknown\",\n    \"requirements\": \"I want to know more about your services.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-lead",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-lead"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update-webhook/ai-lead",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"John Smith\",\n    \"email\": \"john@example.com\",\n    \"company\": \"Global Tech Solutions\",\n    \"service\": \"AI Workflow Automation\",\n    \"budget\": \"8000 USD\",\n    \"timeline\": \"30 days\",\n    \"requirements\": \"We need AI agents and n8n automation for customer support and lead management.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-lead",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-lead"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "new-update-webhook/ai-lead Copy",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"David Brown\",\n    \"email\": \"david@example.com\",\n    \"company\": \"\",\n    \"service\": \"Software Development\",\n    \"budget\": \"\",\n    \"timeline\": \"\",\n    \"requirements\": \"I need some information about software development.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5678/webhook/ai-lead",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5678",
+          "path": [
+            "webhook",
+            "ai-lead"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:4000/api/ai/generate",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"prompt\": \"Generate a professional invoice using the following details:\\n\\n**Invoice Details**\\n- Invoice Number: INV-2026-001\\n- Invoice Date: 25 November 2026\\n- Due Date: 10 December 2026\\n- Currency: USD\\n- Payment Status: Unpaid\\n- Payment Terms: Net 15 Days\\n\\n**Bill From**\\n- Company Name: NovaTech Solutions\\n- Contact Person: John Smith\\n- Email: billing@novatech.example\\n- Phone: +1 202-555-0145\\n- Address: 123 Business Avenue, New York, USA\\n- Tax ID: TAX-123456789\\n\\n**Bill To**\\n- Company Name: Global Digital Solutions\\n- Contact Person: David Wilson\\n- Email: accounts@globaldigital.example\\n- Phone: +1 202-555-0168\\n- Address: 456 Market Street, California, USA\\n\\n**Invoice Items**\\n\\n| Description | Qty | Unit Price | Amount |\\n|---|---:|---:|---:|\\n| Website Development | 1 | $500 | $500 |\\n| API Integration | 2 | $150 | $300 |\\n| Bug Fixing | 5 | $40 | $200 |\\n| Technical Support | 10 | $20 | $200 |\\n\\n**Payment Summary**\\n- Subtotal: $1,200.00\\n- Discount (10%): $120.00\\n- Tax (5% after discount): $54.00\\n- Shipping Charges: $0.00\\n- Grand Total: $1,134.00\\n- Amount Paid: $0.00\\n- Balance Due: $1,134.00\\n\\n**Bank Details**\\n- Bank Name: Demo Business Bank\\n- Account Title: NovaTech Solutions\\n- Account Number: 000123456789\\n- SWIFT Code: DEMOXX00\\n- Payment Method: Bank Transfer\\n\\n**Company Branding**\\n- Logo: NovaTech Solutions, blue and white professional logo.\\n- Signature: John Smith, Managing Director.\\n- Stamp: NovaTech Solutions — Authorized Company Stamp.\\n\\n**Notes**\\nThank you for choosing our services. We appreciate your business and look forward to working with you again.\\n\\n**Terms and Conditions**\\n- Payment must be completed within 15 days.\\n- Please include the invoice number in your payment reference.\\n- Additional services will be billed separately.\\n\\nUse a modern, professional invoice layout with a blue and white color scheme. Include the company logo at the top and the authorized signature and company stamp at the bottom.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:4000/api/ai/generate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "4000",
+          "path": [
+            "api",
+            "ai",
+            "generate"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
